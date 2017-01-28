@@ -29,3 +29,5 @@ FollowすべきTwitterアカウント
   * NAISTにおられ、現カーネギーメロン大学助教のグラム先生。翻訳の研究をされていて、ツールの開発なども行っている
 * [@chrmanning](https://twitter.com/chrmanning)
   * Christopher Manningさん。Stanford NLP Groupの中の人で、資料がとにかくわかりやすい
+* [@yvespeirsman](https://twitter.com/yvespeirsman)
+  * Stanfordを卒業して、[NLP Town](http://nlp.town/)という自然言語系のサービスを提供する会社で働いている方
