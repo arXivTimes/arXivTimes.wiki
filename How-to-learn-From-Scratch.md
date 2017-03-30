@@ -7,11 +7,21 @@
 
 * [CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu/)
   * Stanfordの、Computer Visionの講座。これが鉄板。
+  * こちらのコースを受講後に、まとめた記事。[解説編](http://qiita.com/icoxfog417/items/5fd55fad152231d706c2)と[実装編](http://qiita.com/icoxfog417/items/5aa1b3f87bb294f84bac)。
 
 # NLP
 
 * [CS224d: Deep Learning for Natural Language Processing](http://cs224d.stanford.edu/)
   * Stanfordの、自然言語処理におけるDNNの講座。これが鉄板。
+* [oxford-cs-deepnlp-2017/lectures](https://github.com/oxford-cs-deepnlp-2017/lectures)
+  * Oxford大学で行われた自然言語の講義資料。言語モデルや音声認識、QAタスクなど幅広く扱い、それらでDNNをどう利用するかも述べられている。
+  * [講義動画](https://www.youtube.com/playlist?list=PL613dYIGMXoZBtZhbyiBqb0QtgK6oJbpm)もある。
+
+## Dialog
+
+* [対話システム (自然言語処理シリーズ)](https://www.amazon.co.jp/dp/433902757X)
+  * 対話研究の歴史、またその実装のアプローチまで、網羅的に書かれたまさに学習の起点となる本
+  * こちらを[まとめた記事](http://qiita.com/Hironsan/items/6425787ccbee75dfae36)
 
 ## Representation
 
@@ -23,13 +33,21 @@
 
 * [6.S094: Deep Learning for Self-Driving Cars](http://selfdrivingcars.mit.edu/)
   * MITの自動運転車のコース。初歩からかなりわかりやすく解説してくれている
-* [Deep Reinforcement Learning: An Overview](https://arxiv.org/abs/1701.07274)
-  * 現時点での深層学習による強化学習のまとめ。自然言語処理や音楽生成などの今後の適用領域についての紹介もされており、また教材リストも付属というお得なサマリ
+* [techcircle_openai_handson](https://github.com/icoxfog417/techcircle_openai_handson)
+  * 強化学習で学んだ内容をまとめ、ハンズオン資料にしたもの。
+  * Qiitaの記事は[こちら](http://qiita.com/icoxfog417/items/242439ecd1a477ece312)。
 * [Practical_RL](https://github.com/yandexdataschool/Practical_RL)
   * ロシア?の大学で行われている実践的な強化学習の講義の資料(資料は英語なので大丈夫)。資料はかなりしっかりしているほか、OpenAI Gymを利用したDQNの実装なども行っている。
 
-たぶん最初にはきついもの
+**Paper**
+
+* [Deep Reinforcement Learning: An Overview](https://arxiv.org/abs/1701.07274)
+  * 現時点での深層学習による強化学習のまとめ。自然言語処理や音楽生成などの今後の適用領域についての紹介もされており、また教材リストも付属というお得なサマリ
+
+
+**Not Recommend**
 
 * [CS 294: Deep Reinforcement Learning, Spring 2017](http://rll.berkeley.edu/deeprlcourse/)
   * UC Berkeleyの強化学習の講座。講義資料はまとまっているが、数式が多くこれを最初にやるにはきついと思う。
-
+* [Udacity Reinforcement Learning](https://www.udacity.com/course/reinforcement-learning--ud600)
+  * 2人の講師の掛け合いで進む講座。テンポはよく時折笑いのポイントもあるが、その分わかりやすいというわけではない。また、ボリュームも少なめ。
