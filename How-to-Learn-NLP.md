@@ -1,0 +1,1 @@
+* https://nlp.stanford.edu/~manning/talks/Simons-Institute-Manning-2017.pdf
