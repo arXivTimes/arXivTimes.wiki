@@ -31,3 +31,5 @@ FollowすべきTwitterアカウント
   * Christopher Manningさん。Stanford NLP Groupの中の人で、資料がとにかくわかりやすい
 * [@yvespeirsman](https://twitter.com/yvespeirsman)
   * Stanfordを卒業して、[NLP Town](http://nlp.town/)という自然言語系のサービスを提供する会社で働いている方
+* [@seb_ruder](https://twitter.com/seb_ruder)
+  * Microsoft, SAPなどを渡り歩いて今は[AYLIEN](http://aylien.com/)という自然言語解析のスタートアップで働いている？と思われる方。分散表現に強い方のようで、[ブログ](http://sebastianruder.com/#open)はとても参考になる。また、転移学習の記事も秀逸。
