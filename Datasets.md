@@ -1,5 +1,11 @@
 # Image
 
+* [MNIST](http://yann.lecun.com/exdb/mnist/)  
+  * 言わずと知れた手書き文字のデータ
+* [CIFAR-10](http://www.cs.toronto.edu/~kriz/cifar.html)
+  * 言わずと知れた10クラス(airplane, automobileなど)にラベル付された画像集。CIFAR-100というより詳細なラベル付けがされたものもある
+* [The Oxford-IIIT Pet Dataset](http://www.robots.ox.ac.uk/~vgg/data/pets/)
+  * CIFAR-10と同様、ラベル付きのデータ。その名の通り動物系
 * [YouTube-8M](https://research.google.com/youtube8m/)
   * Googleが公開した800万にも上る動画のデータセット。コンピューター資源が少ない環境でも活用できるように、動画フレームからInception-V3で特徴抽出済みのデータも公開。これがあればTensorFlow(GPU(single))で1日で学習できるらしい。 
 * [YouTube-BoundingBoxes](https://research.google.com/youtube-bb/)
@@ -16,6 +22,9 @@
 * [SceneNet RGB-D](https://robotvault.bitbucket.io/scenenet-rgbd.html)
   * 物理シミュレーターでシーン(部屋の中にものが散らばった環境)を作り、そこでカメラの軌跡を設定し映像を作製、その映像のRGB+Depthをデータ化、という感じで生成
   * [SceneNet RGB-D: 5M Photorealistic Images of Synthetic Indoor Trajectories with Ground Truth](https://arxiv.org/abs/1612.05079)
+* [ShapeNet](http://shapenet.cs.stanford.edu/)
+  * 3Dモデルのデータセット。家具から飛行機までと、色々な種類のモデルがそろっている。
+  * 
 
 # NLP
 
@@ -47,6 +56,8 @@
 
 # Audio
 
+* [DCASE](http://www.cs.tut.fi/sgn/arg/dcase2016/task-acoustic-scene-classification)
+  * 自然音の分類を行うタスク(公園の音、オフィスの音など)で、学習・評価用データが公開されている。
 * [Freesound 4 seconds](https://archive.org/details/freesound4s)
   * FreeSoundの音声データとそのメタデータをまとめたデータセットが公開(普通は頑張ってAPIを叩かないと行けなかった)。音響特徴を捉えるモデルの学習に役立ちそう(以前楽器の分類の学習に使ったことがある)。 
 * [AudioSet](https://research.google.com/audioset/)
@@ -69,13 +80,19 @@
 
 # Dataset Summary Page
 
+* [kaggle](https://www.kaggle.com/)
+  * データ解析のコンペティションサイト。モデルの精度を競い合うことができ、データも提供されている。[Kaggle Datasets](https://www.kaggle.com/datasets)でデータの検索、また公開もできるようになった。
 * [国立情報学研究所](http://www.nii.ac.jp/dsc/idr/datalist.html)
   * 日本国内で公開されているデータセットはたいていここを見れば手に入る。ただ研究用途のみで申請書が必要。
 * [Harvard Dataverse](https://dataverse.harvard.edu/)
   * ハーバード大学が公開している研究データのセット。自然音のクラス分類のデータ(ESC)などがある。
+* [UC Irvine Machine Learning Repository](https://archive.ics.uci.edu/ml/index.html)
+  * 機械学習のためのデータセットを集めているサイト。
 * [20 Weird & Wonderful Datasets for Machine Learning](https://medium.com/@olivercameron/20-weird-wonderful-datasets-for-machine-learning-c70fc89b73d5)
   * 機械学習で使えるデータセットのまとめ集。UFOレポートとか面白いデータもある。
 * [自然言語/音声認識学習用データのまとめ](http://qiita.com/icoxfog417/items/44aeb9486ce1b7130f76)
+* [Microsoft Azure Marketplace](https://datamarket.azure.com/browse/data)
+  * NFLの試合結果や人口統計など、様々なデータが提供されている(有料なものもあるたが、無料も多い)。
 
 # For make your own
 
