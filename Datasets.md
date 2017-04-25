@@ -77,7 +77,7 @@
   * 機械学習で使えるデータセットのまとめ集。UFOレポートとか面白いデータもある。
 * [自然言語/音声認識学習用データのまとめ](http://qiita.com/icoxfog417/items/44aeb9486ce1b7130f76)
 
-# Make your own
+# For make your own
 
 * [ヒューマンコンピュテーションとクラウドソーシング ](https://www.amazon.co.jp/dp/4061529137)
 * [Crowdsourcing (for NLP)](http://veredshwartz.blogspot.jp/2016/08/crowdsourcing-for-nlp.html)
