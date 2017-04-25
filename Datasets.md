@@ -30,6 +30,8 @@
   * Ubuntuのテクニカルサポートの対話データ
 * [SQuAD](https://rajpurkar.github.io/SQuAD-explorer/)
   * Stanfordの公開してる質問応答の大規模データセット
+* [Maluuba News QA](http://datasets.maluuba.com/NewsQA)
+  * CNNのニュース記事をベースにした質問応答のデータセット。質問数は10万overというサイズ。SQuAD同様、質問はクラウドソーシングで作成しており、回答は本文中の抜粋(一単語とは限らない)になる。しかも、答えられない可能性もあるという歯ごたえのある問題設定になっている。 
 * [DeepMind Q&A Dataset](http://cs.nyu.edu/~kcho/DMQA/)
   * CNN/Daily Mailのデータセット。その記事に関する質問のデータもある
   * Stanfordの研究で、だいぶ簡単な質問しかないことが明らかになっているので利用は注意->[文章を読み、理解する機能の獲得に向けて-Machine Comprehensionの研究動向-](https://www.slideshare.net/takahirokubo7792/machine-comprehension)
@@ -68,6 +70,10 @@
 
 # Make your own
 
+* [ヒューマンコンピュテーションとクラウドソーシング ](https://www.amazon.co.jp/dp/4061529137)
+* [Crowdsourcing (for NLP)](http://veredshwartz.blogspot.jp/2016/08/crowdsourcing-for-nlp.html)
+  * データを集めるのに欠かせない、クラウドソーシングの活用方法についての記事。クラウドソーシングに向いているタスク、信頼性担保の方法、料金についてなど実践的な内容が紹介されている。
+* [Natural Language Annotation for Machine Learning](http://shop.oreilly.com/product/0636920020578.do)
 * [バッドデータハンドブック ―データにまつわる問題への19の処方箋](https://www.amazon.co.jp/dp/4873116406)
 * [ガラポン](http://garapon.tv/developer/)
   * APIでテレビの字幕のデータを取ることができるらしい
