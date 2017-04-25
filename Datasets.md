@@ -63,6 +63,12 @@
 
 # Other
 
+* [MoleculeNet](https://arxiv.org/abs/1703.00564)
+  * MoleculeNetという、新薬発見のための分子・分子物理・生体物理・生体？という4種類のデータを包含したデータセットが公開。
+  * [DeepChem](https://github.com/deepchem/deepchem)という化学特化のライブラリに組込済
+
+# Dataset Summary Page
+
 * [国立情報学研究所](http://www.nii.ac.jp/dsc/idr/datalist.html)
   * 日本国内で公開されているデータセットはたいていここを見れば手に入る。ただ研究用途のみで申請書が必要。
 * [Harvard Dataverse](https://dataverse.harvard.edu/)
@@ -70,9 +76,6 @@
 * [20 Weird & Wonderful Datasets for Machine Learning](https://medium.com/@olivercameron/20-weird-wonderful-datasets-for-machine-learning-c70fc89b73d5)
   * 機械学習で使えるデータセットのまとめ集。UFOレポートとか面白いデータもある。
 * [自然言語/音声認識学習用データのまとめ](http://qiita.com/icoxfog417/items/44aeb9486ce1b7130f76)
-* [MoleculeNet](https://arxiv.org/abs/1703.00564)
-  * MoleculeNetという、新薬発見のための分子・分子物理・生体物理・生体？という4種類のデータを包含したデータセットが公開。
-  * [DeepChem](https://github.com/deepchem/deepchem)という化学特化のライブラリに組込済
 
 # Make your own
 
