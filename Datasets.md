@@ -22,6 +22,8 @@
 * [SceneNet RGB-D](https://robotvault.bitbucket.io/scenenet-rgbd.html)
   * 物理シミュレーターでシーン(部屋の中にものが散らばった環境)を作り、そこでカメラの軌跡を設定し映像を作製、その映像のRGB+Depthをデータ化、という感じで生成
   * [SceneNet RGB-D: 5M Photorealistic Images of Synthetic Indoor Trajectories with Ground Truth](https://arxiv.org/abs/1612.05079)
+* [ScanNet](http://www.scan-net.org/)
+  * 1500以上のスキャンで得られた250万もの3D(RGB-D)画像のデータセット。カメラ位置・サーフェス・セグメンテーションなどのアノテーションがされている。
 * [ShapeNet](http://shapenet.cs.stanford.edu/)
   * 3Dモデルのデータセット。家具から飛行機までと、色々な種類のモデルがそろっている。
   * 
