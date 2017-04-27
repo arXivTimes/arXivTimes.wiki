@@ -26,7 +26,7 @@
   * 1500以上のスキャンで得られた250万もの3D(RGB-D)画像のデータセット。カメラ位置・サーフェス・セグメンテーションなどのアノテーションがされている。
 * [ShapeNet](http://shapenet.cs.stanford.edu/)
   * 3Dモデルのデータセット。家具から飛行機までと、色々な種類のモデルがそろっている。
-  * 
+
 
 # NLP
 
@@ -96,7 +96,7 @@
 * [Microsoft Azure Marketplace](https://datamarket.azure.com/browse/data)
   * NFLの試合結果や人口統計など、様々なデータが提供されている(有料なものもあるたが、無料も多い)。
 
-# For make your own
+# To make your own
 
 * [ヒューマンコンピュテーションとクラウドソーシング ](https://www.amazon.co.jp/dp/4061529137)
 * [Crowdsourcing (for NLP)](http://veredshwartz.blogspot.jp/2016/08/crowdsourcing-for-nlp.html)
