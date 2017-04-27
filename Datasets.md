@@ -28,6 +28,7 @@
   * 3Dモデルのデータセット。家具から飛行機までと、色々な種類のモデルがそろっている。
 * [KITTI](http://www.cvlibs.net/datasets/kitti/)
   * 自動運転車のためのデータセット。ドイツの中規模都市であるカールスルーエ周辺～高速道路での運転から得られた画像が提供されている。画像は、最大15台の車と30人の歩行者が映っている。
+  * 同様のデータセットに、[ISPRS](http://www.cvlibs.net/projects/autonomous_vision_survey/)、[MOT](https://motchallenge.net/)、[Cityscapes](https://www.cityscapes-dataset.com/)等がある。自動運転は画像認識の複合的なタスクなので、画像でデータがないと思ったら一度目を通してみるといいかもしれない。
 
 # NLP
 
