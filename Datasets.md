@@ -34,6 +34,7 @@
   * [Zero-Shot Visual Question Answering](https://arxiv.org/abs/1611.05546)
 * [VisDial Dataset](https://visualdialog.org/data)
   * MS COCOの画像をベースに、それについてのQとAが付与されている。Training用に8万、Validation用に4万が利用可能
+  * [アノテーションツールまで公開されている](https://github.com/batra-mlp-lab/visdial-amt-chat)ので、さらに集めることも可能。
 
 # NLP
 
