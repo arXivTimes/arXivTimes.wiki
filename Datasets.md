@@ -14,9 +14,6 @@
   * Googleが公開した900万、ImageNetをこえる6000カテゴリのアノテーション済みデータ。こちらから利用可能。中身はURL+ラベルになっているので、怖がらずにcloneして大丈夫。
 * [CelebA Dataset](http://mmlab.ie.cuhk.edu.hk/projects/CelebA.html)
   * 20万件の顔画像データと、それに撮影場所や40の特性(笑っているとか、ヒゲがあるとか)がセットになったデータ。また一万件程度は身元のデータがある(有名人などの画像)。
-* [VQA](http://www.visualqa.org/index.html)
-  * 画像を見て質問に答えるタスクでは、学習した画像についてだけ答えられる、良くある答え(「2つ」とか)を多めに繰り出して精度が上がっているなど明らかな過適合が見られた。そこで真実見たことない画像(Zero-Shot)に回答可能かをテストするためのデータとベースラインモデルの提案 
-  * [Zero-Shot Visual Question Answering](https://arxiv.org/abs/1611.05546)
 * [MS COCO](http://mscoco.org/home/)
   * 認識・セグメンテーション等のデータを含む物体認識のための統合的なデータセット
 * [SceneNet RGB-D](https://robotvault.bitbucket.io/scenenet-rgbd.html)
@@ -29,6 +26,14 @@
 * [KITTI](http://www.cvlibs.net/datasets/kitti/)
   * 自動運転車のためのデータセット。ドイツの中規模都市であるカールスルーエ周辺～高速道路での運転から得られた画像が提供されている。画像は、最大15台の車と30人の歩行者が映っている。
   * 同様のデータセットに、[ISPRS](http://www.cvlibs.net/projects/autonomous_vision_survey/)、[MOT](https://motchallenge.net/)、[Cityscapes](https://www.cityscapes-dataset.com/)等がある。自動運転は画像認識の複合的なタスクなので、画像でデータがないと思ったら一度目を通してみるといいかもしれない。
+
+## Visual x NLP
+
+* [VQA](http://www.visualqa.org/index.html)
+  * 画像を見て質問に答えるタスクでは、学習した画像についてだけ答えられる、良くある答え(「2つ」とか)を多めに繰り出して精度が上がっているなど明らかな過適合が見られた。そこで真実見たことない画像(Zero-Shot)に回答可能かをテストするためのデータとベースラインモデルの提案 
+  * [Zero-Shot Visual Question Answering](https://arxiv.org/abs/1611.05546)
+* [VisDial Dataset](https://visualdialog.org/data)
+  * MS COCOの画像をベースに、それについてのQとAが付与されている。Training用に8万、Validation用に4万が利用可能
 
 # NLP
 
