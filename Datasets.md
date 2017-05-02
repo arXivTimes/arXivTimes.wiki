@@ -21,6 +21,9 @@
   * [SceneNet RGB-D: 5M Photorealistic Images of Synthetic Indoor Trajectories with Ground Truth](https://arxiv.org/abs/1612.05079)
 * [ScanNet](http://www.scan-net.org/)
   * 1500以上のスキャンで得られた250万もの3D(RGB-D)画像のデータセット。カメラ位置・サーフェス・セグメンテーションなどのアノテーションがされている。
+* [ADE20K](http://groups.csail.mit.edu/vision/datasets/ADE20K/)
+  * 物体認識のためのデータセット。MITの[Scene Parsing Challenge](http://sceneparsing.csail.mit.edu/)で使用されている。20,000のセグメンテーション、またさらにその中のパーツといった細かいデータも提供されている。
+  * [Semantic Understanding of Scenes through the ADE20K Dataset](https://github.com/arXivTimes/arXivTimes/issues/291)
 * [ShapeNet](http://shapenet.cs.stanford.edu/)
   * 3Dモデルのデータセット。家具から飛行機までと、色々な種類のモデルがそろっている。
 * [KITTI](http://www.cvlibs.net/datasets/kitti/)
