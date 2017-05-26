@@ -9,3 +9,4 @@
 
 * [OpenAI Gym](https://gym.openai.com/)
 * [malmo](https://github.com/Microsoft/malmo#getting-started)
+  * マルチエージェントの学習に特化している
