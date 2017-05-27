@@ -4,6 +4,7 @@
 * [spaCy](https://spacy.io/)
 * [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/)
 * [ParlAI](https://github.com/facebookresearch/ParlAI)
+* [NeuroNER](http://neuroner.com/)
 
 # Reinforcement Learning
 
