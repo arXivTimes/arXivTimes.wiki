@@ -23,3 +23,8 @@
 * [HyperTools](http://hypertools.readthedocs.io/en/latest/)
 * [Picasso](https://medium.com/merantix/picasso-a-free-open-source-visualizer-for-cnns-d8ed3a35cfc5)
 
+# Official Implementation
+
+* [OpenAI Baselines](https://github.com/openai/baselines)
+* [Memory-Augmented Neural Networks](https://github.com/facebook/MemNN)
+* [Neural-Dialogue-Generation](https://github.com/jiweil/Neural-Dialogue-Generation)
