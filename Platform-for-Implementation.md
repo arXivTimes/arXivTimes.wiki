@@ -15,3 +15,9 @@
 # Annotation
 
 * [visdial-amt-chat](https://github.com/batra-mlp-lab/visdial-amt-chat)
+
+# Visualization
+
+* [HyperTools](http://hypertools.readthedocs.io/en/latest/)
+* [Picasso](https://medium.com/merantix/picasso-a-free-open-source-visualizer-for-cnns-d8ed3a35cfc5)
+
