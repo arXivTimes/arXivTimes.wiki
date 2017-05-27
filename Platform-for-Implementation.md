@@ -13,6 +13,8 @@
 * [OpenAI Gym](https://gym.openai.com/)
 * [malmo](https://github.com/Microsoft/malmo#getting-started)
   * マルチエージェントの学習に特化している
+* [TorchCraft](https://github.com/TorchCraft/TorchCraft)
+  * [StarCraft](http://us.blizzard.com/en-us/games/sc/)を学習するための環境
 
 # Annotation
 
@@ -28,3 +30,4 @@
 * [OpenAI Baselines](https://github.com/openai/baselines)
 * [Memory-Augmented Neural Networks](https://github.com/facebook/MemNN)
 * [Neural-Dialogue-Generation](https://github.com/jiweil/Neural-Dialogue-Generation)
+* [PixelCNN++](https://github.com/openai/pixel-cnn)
