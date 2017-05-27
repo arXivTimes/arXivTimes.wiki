@@ -5,6 +5,7 @@
 * [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/)
 * [ParlAI](https://github.com/facebookresearch/ParlAI)
 * [NeuroNER](http://neuroner.com/)
+* [Stanford NLP Software](https://nlp.stanford.edu/software/)
 
 # Reinforcement Learning
 
