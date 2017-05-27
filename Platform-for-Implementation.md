@@ -11,3 +11,7 @@
 * [OpenAI Gym](https://gym.openai.com/)
 * [malmo](https://github.com/Microsoft/malmo#getting-started)
   * マルチエージェントの学習に特化している
+
+# Annotation
+
+* [visdial-amt-chat](https://github.com/batra-mlp-lab/visdial-amt-chat)
