@@ -6,6 +6,7 @@
 * [ParlAI](https://github.com/facebookresearch/ParlAI)
 * [NeuroNER](http://neuroner.com/)
 * [Stanford NLP Software](https://nlp.stanford.edu/software/)
+* [日本語自動品詞分解ツール](http://tool.konisimple.net/text/hinshi_keitaiso)
 
 # Reinforcement Learning
 
