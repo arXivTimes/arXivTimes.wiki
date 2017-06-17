@@ -40,6 +40,8 @@
   * Qiitaの記事は[こちら](http://qiita.com/icoxfog417/items/242439ecd1a477ece312)。
 * [Practical_RL](https://github.com/yandexdataschool/Practical_RL)
   * ロシア?の大学で行われている実践的な強化学習の講義の資料(資料は英語なので大丈夫)。資料はかなりしっかりしているほか、OpenAI Gymを利用したDQNの実装なども行っている。
+* [Deep Reinforcement Learning and Control Spring 2017, CMU 10703](https://katefvision.github.io/)
+* [CS 294: Deep Reinforcement Learning, Spring 2017](http://rll.berkeley.edu/deeprlcourse/)
 
 **Paper**
 
