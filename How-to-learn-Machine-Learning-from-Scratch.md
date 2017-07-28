@@ -7,6 +7,8 @@
 
 * [Numerical Linear Algebra for Coders](https://github.com/fastai/numerical-linear-algebra/blob/master/README.md) 
   * 用例を通じて学ぶ線形代数。Numpy, scikit-learn, PyTorchを利用した実装を通じてその背後の仕組みを学ぶというスタイル。
+* [A Practical Guide to Tree Based Learning Algorithms](https://sadanand-singh.github.io/posts/treebasedmodels/)
+  * コンペティションでもよく利用される木構造ベースのアルゴリズム(決定木やランダムフォレストなど)を初歩から学べるコンテンツ
 * [PRML輪読#1~#14](https://www.slideshare.net/matsuolab/)
   * 読みこなすのが難しいと噂のPRMLについて、東大松尾研の方々がまとめた輪講用資料
 
