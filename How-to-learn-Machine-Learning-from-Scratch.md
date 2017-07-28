@@ -3,6 +3,11 @@
 * [Coursera Machine Learning](https://www.coursera.org/learn/machine-learning)
   * 最初はここから。ほかのどんな書籍やブログよりよい。
 
+# Math
+
+* [Numerical Linear Algebra for Coders](https://github.com/fastai/numerical-linear-algebra/blob/master/README.md) 
+  * 用例を通じて学ぶ線形代数。Numpy, scikit-learn, PyTorchを利用した実装を通じてその背後の仕組みを学ぶというスタイル。
+
 # Vision
 
 * [CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu/)
