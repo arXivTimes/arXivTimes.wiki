@@ -8,6 +8,8 @@
 * [CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu/)
   * Stanfordの、Computer Visionの講座。これが鉄板。
   * こちらのコースを受講後に、まとめた記事。[解説編](http://qiita.com/icoxfog417/items/5fd55fad152231d706c2)と[実装編](http://qiita.com/icoxfog417/items/5aa1b3f87bb294f84bac)。
+* [cvpr2017_gan_tutorial](https://github.com/mingyuliutw/cvpr2017_gan_tutorial)
+  * CVPR2017でのGANのチュートリアル資料。GAN以前の手法の問題点から紹介しており、GAN登場の背景から仕組み、学習方法までを習得できる完全盤的資料。
 
 # NLP
 
