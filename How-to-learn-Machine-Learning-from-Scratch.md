@@ -37,6 +37,8 @@
 * [対話システム (自然言語処理シリーズ)](https://www.amazon.co.jp/dp/433902757X)
   * 対話研究の歴史、またその実装のアプローチまで、網羅的に書かれたまさに学習の起点となる本
   * こちらを[まとめた記事](http://qiita.com/Hironsan/items/6425787ccbee75dfae36)
+* [Deep Learning for Dialogue Systems](https://www.csie.ntu.edu.tw/~yvchen/doc/DeepDialogue_Tutorial.pdf)
+  * ACL 2017での、対話システムのチュートリアル資料。ベーシックなフレーム型の対話からDNNまで、網羅的に解説されている。
 
 ## Representation
 
