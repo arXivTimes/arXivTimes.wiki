@@ -78,3 +78,11 @@
   * UC Berkeleyの強化学習の講座。講義資料はまとまっているが、数式が多くこれを最初にやるにはきついと思う。
 * [Udacity Reinforcement Learning](https://www.udacity.com/course/reinforcement-learning--ud600)
   * 2人の講師の掛け合いで進む講座。テンポはよく時折笑いのポイントもあるが、その分わかりやすいというわけではない。また、ボリュームも少なめ。
+
+# Understanding DNN
+
+* [Methods for Interpreting and Understanding Deep Neural Networks](https://arxiv.org/abs/1706.07979)
+  * DNNの判断を理解するための研究のまとめ。ネットワークが反応する入力を見つける方法(Activation Maximizationなど)、判断根拠となった特徴を入力にマップする方法(Relevance Propagationなど)などを紹介、説明力の比較方法についても記載している
+* [Tutorial on Methods for Interpreting and Understanding Deep Neural Networks](http://iphome.hhi.de/samek/pdf/ICASSP2017_T9_3.pdf)
+  * ICASSP 2017のチュートリアル資料。DNNの判断に寄与する点を明らかにする手法とともに、説明力の評価手法についても議論されている。
+
