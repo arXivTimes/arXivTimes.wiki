@@ -55,6 +55,11 @@
 * [Deep Learning for Semantic Composition](http://egrefen.com/docs/acl17tutorial.pdf)
   * 文の意味解釈を行うタスクにDNNを適用する際の手法について、体系的なまとめ。
 
+# Audio
+
+* [Neural Nets for Generating Music](https://medium.com/artists-and-machine-intelligence/neural-nets-for-generating-music-f46dffac21c0)
+  * 音楽生成の歴史をまとめた大作ブログ。Markov ChainからRNN(LSTM)の利用、Magentaの紹介、CNNを利用したWaveNet、そこからさらにSampleRNNなど2017/8までの音楽生成の歴史と研究を概観できる。
+
 # Reinforcement Learning
 
 * [6.S094: Deep Learning for Self-Driving Cars](http://selfdrivingcars.mit.edu/)
