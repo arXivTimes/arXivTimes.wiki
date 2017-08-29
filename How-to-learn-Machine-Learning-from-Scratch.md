@@ -76,6 +76,8 @@
 
 * [Deep Reinforcement Learning: An Overview](https://arxiv.org/abs/1701.07274)
   * 現時点での深層学習による強化学習のまとめ。自然言語処理や音楽生成などの今後の適用領域についての紹介もされており、また教材リストも付属というお得なサマリ
+* [Deep Learning for Video Game Playing](https://arxiv.org/pdf/1708.07902.pdf)
+  * 深層学習x強化学習でゲームを攻略する研究のまとめ。どんな手法がどんな種類のゲームに使われているかなどもまとめられている。
 
 **Not Recommend**
 
