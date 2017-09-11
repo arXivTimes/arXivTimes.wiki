@@ -67,6 +67,7 @@
 * [techcircle_openai_handson](https://github.com/icoxfog417/techcircle_openai_handson)
   * 強化学習で学んだ内容をまとめ、ハンズオン資料にしたもの。
   * Qiitaの記事は[こちら](http://qiita.com/icoxfog417/items/242439ecd1a477ece312)。
+  * DQNはこちらの資料も端的にまとまっている。[Human-level control through deep reinforcement learning](http://ir.hit.edu.cn/~jguo/docs/notes/dqn-atari.pdf)
 * [Practical_RL](https://github.com/yandexdataschool/Practical_RL)
   * ロシア?の大学で行われている実践的な強化学習の講義の資料(資料は英語なので大丈夫)。資料はかなりしっかりしているほか、OpenAI Gymを利用したDQNの実装なども行っている。
 * [Deep Reinforcement Learning and Control Spring 2017, CMU 10703](https://katefvision.github.io/)
