@@ -31,6 +31,8 @@
 
 * [CS224d: Deep Learning for Natural Language Processing](http://cs224d.stanford.edu/)
   * Stanfordの、自然言語処理におけるDNNの講座。これが鉄板。
+* [Natural Language Processing](https://web.stanford.edu/~jurafsky/NLPCourseraSlides.html)
+  * Stanfordの、DNNでない頃のNLPのコース資料。基本的なテキストの処理方法や言語モデルといったベーシックなところを扱ってくれている。
 * [oxford-cs-deepnlp-2017/lectures](https://github.com/oxford-cs-deepnlp-2017/lectures)
   * Oxford大学で行われた自然言語の講義資料。言語モデルや音声認識、QAタスクなど幅広く扱い、それらでDNNをどう利用するかも述べられている。
   * [講義動画](https://www.youtube.com/playlist?list=PL613dYIGMXoZBtZhbyiBqb0QtgK6oJbpm)もある。
