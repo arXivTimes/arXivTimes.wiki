@@ -3,6 +3,11 @@
 * [Coursera Machine Learning](https://www.coursera.org/learn/machine-learning)
   * 最初はここから。ほかのどんな書籍やブログよりよい。
 
+## Each Models
+
+* [A Kaggle Master Explains Gradient Boosting](http://blog.kaggle.com/2017/01/23/a-kaggle-master-explains-gradient-boosting/)
+  * XGBoostをブラックボックスに使っていませんか？ということで、Gradient Boostingの解説。簡単な例からステップをふんでわかりやすく解説している。
+
 # Math
 
 * [Numerical Linear Algebra for Coders](https://github.com/fastai/numerical-linear-algebra/blob/master/README.md) 
