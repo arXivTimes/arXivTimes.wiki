@@ -83,6 +83,8 @@
 * [CS 294: Deep Reinforcement Learning, Spring 2017](http://rll.berkeley.edu/deeprlcourse/)
 * [Deep RL Bootcamp](https://sites.google.com/view/deep-rl-bootcamp/lectures)
   * Berkeleyで開催された深層強化学習を2日で学ぶブートキャンプの資料。すべての講義の動画とスライドが公開されている。
+* [Evolutional Strategy](http://blog.otoro.net/2017/10/29/visual-evolution-strategies/)
+  * 進化戦略を強化学習に適用する手法について、仕組みと実装を交えながら解説してくれている。
 
 **Research**
 
