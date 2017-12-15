@@ -9,6 +9,8 @@
 
 * [A Kaggle Master Explains Gradient Boosting](http://blog.kaggle.com/2017/01/23/a-kaggle-master-explains-gradient-boosting/)
   * XGBoostをブラックボックスに使っていませんか？ということで、Gradient Boostingの解説。簡単な例からステップをふんでわかりやすく解説している。
+* [Introduction to Gaussian Processes - Part I](http://bridg.land/posts/gaussian-processes-1)
+  * ガウス過程の解説記事
 
 # Math
 
