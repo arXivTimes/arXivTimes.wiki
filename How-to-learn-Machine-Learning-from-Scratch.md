@@ -2,6 +2,8 @@
 
 * [Coursera Machine Learning](https://www.coursera.org/learn/machine-learning)
   * 最初はここから。ほかのどんな書籍やブログよりよい。
+* [NIPS HIGHLIGHTS, LEARN HOW TO CODE A PAPER WITH STATE OF THE ART FRAMEWORKS](https://mltrain.cc/events/nips-highlights-learn-how-to-code-a-paper-with-state-of-the-art-frameworks/)
+  * NIPS2017で開催された、最新の研究をどうTensorFlowやPyTorchといった機械学習フレームワークのコードに落とし込んでいくのかというワークショップの資料
 
 ## Each Models
 
