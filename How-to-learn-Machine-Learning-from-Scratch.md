@@ -4,6 +4,8 @@
   * 最初はここから。ほかのどんな書籍やブログよりよい。
 * [NIPS HIGHLIGHTS, LEARN HOW TO CODE A PAPER WITH STATE OF THE ART FRAMEWORKS](https://mltrain.cc/events/nips-highlights-learn-how-to-code-a-paper-with-state-of-the-art-frameworks/)
   * NIPS2017で開催された、最新の研究をどうTensorFlowやPyTorchといった機械学習フレームワークのコードに落とし込んでいくのかというワークショップの資料
+* [An overview of gradient descent optimization algorithms](https://arxiv.org/abs/1609.04747)
+  * SGDを端緒とした、最適化アルゴリズムについての解説
 
 ## Each Models
 
