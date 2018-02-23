@@ -2,6 +2,8 @@
 
 * [Coursera Machine Learning](https://www.coursera.org/learn/machine-learning)
   * 最初はここから。ほかのどんな書籍やブログよりよい。
+* [CSC 321 Winter 2018 Intro to Neural Networks and Machine Learning]http://www.cs.toronto.edu/~rgrosse/courses/csc321_2018/)
+  * トロント大学のニューラルネット講座。DNN実装ソフトウェアを意識した解説になっていて、理論的な解説の際も実装が意識されていて、ギャップが少なくなるよう意識されている。PyTorchのチュートリアルもあり。
 * [NIPS HIGHLIGHTS, LEARN HOW TO CODE A PAPER WITH STATE OF THE ART FRAMEWORKS](https://mltrain.cc/events/nips-highlights-learn-how-to-code-a-paper-with-state-of-the-art-frameworks/)
   * NIPS2017で開催された、最新の研究をどうTensorFlowやPyTorchといった機械学習フレームワークのコードに落とし込んでいくのかというワークショップの資料
 * [LEARNING WITH LIMITED LABELED DATA: WEAK SUPERVISION AND BEYOND](https://lld-workshop.github.io/#about)
