@@ -2,7 +2,7 @@
 
 * [Coursera Machine Learning](https://www.coursera.org/learn/machine-learning)
   * 最初はここから。ほかのどんな書籍やブログよりよい。
-* [CSC 321 Winter 2018 Intro to Neural Networks and Machine Learning]http://www.cs.toronto.edu/~rgrosse/courses/csc321_2018/)
+* [CSC 321 Winter 2018 Intro to Neural Networks and Machine　Learning](http://www.cs.toronto.edu/~rgrosse/courses/csc321_2018/)
   * トロント大学のニューラルネット講座。DNN実装ソフトウェアを意識した解説になっていて、理論的な解説の際も実装が意識されていて、ギャップが少なくなるよう意識されている。PyTorchのチュートリアルもあり。
 * [NIPS HIGHLIGHTS, LEARN HOW TO CODE A PAPER WITH STATE OF THE ART FRAMEWORKS](https://mltrain.cc/events/nips-highlights-learn-how-to-code-a-paper-with-state-of-the-art-frameworks/)
   * NIPS2017で開催された、最新の研究をどうTensorFlowやPyTorchといった機械学習フレームワークのコードに落とし込んでいくのかというワークショップの資料
@@ -60,6 +60,8 @@
   * 自然言語の基本的な特徴量の抽出方法から、各クラスタリングのアルゴリズムを実際試してみるところまでを紹介している。
 * [Survey of the State of the Art in Natural Language Generation: Core tasks, applications and evaluation](https://github.com/arXivTimes/arXivTimes/issues/563)
 * [Deep Learning for Sentiment Analysis : A Survey](https://arxiv.org/abs/1801.07883)
+* [Introduction to Visual Question Answering: Datasets, Approaches and Evaluation](https://tryolabs.com/blog/2018/03/01/introduction-to-visual-question-answering/)
+  * Visual QAのタスクについて、データセット、ベースライン、評価手法、将来の応用など研究を始めるのに必要なことが一通り書かれた記事(データセットについては問題点まで指摘されている)。
 
 ## Dialog
 
