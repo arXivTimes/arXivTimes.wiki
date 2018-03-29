@@ -91,8 +91,7 @@
 # Reinforcement Learning
 
 * [UCL Course on RL](http://www0.cs.ucl.ac.uk/staff/D.Silver/web/Teaching.html)
-  * 最もわかりやすい。DNN系はサポートしていないが、DNNは単に関数がニューラルネットになるだけなのでそこから先はそれほど難しくない。
-  * 強化学習の基礎から知るならこれが一番
+  * 最もわかりやすい。強化学習の基礎から知るならこれが一番
 * [6.S094: Deep Learning for Self-Driving Cars](http://selfdrivingcars.mit.edu/)
   * MITの自動運転車のコース。初歩からかなりわかりやすく解説してくれている
 * [techcircle_openai_handson](https://github.com/icoxfog417/techcircle_openai_handson)
