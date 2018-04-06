@@ -30,6 +30,8 @@
   * 読みこなすのが難しいと噂のPRMLについて、東大松尾研の方々がまとめた輪講用資料
 * [CSC2541: Scalable and Flexible Models of Uncertainty](https://csc2541-f17.github.io/)
   * トロント大学の確率モデリングの授業。ガウス過程からニューラルネットを使ったベイジアンネットなどを扱い、しかもTensorFlowやStan、Edwardといったライブラリを使った実習もある。
+* [A birds-eye view of optimization algorithms](http://fa.bianp.net/teaching/2018/eecs227at/)
+  * 最適化の手法について、図解付きの解説。
 
 # Vision
 
