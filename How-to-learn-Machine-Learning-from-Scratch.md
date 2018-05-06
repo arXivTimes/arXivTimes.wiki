@@ -68,6 +68,8 @@
 * [Deep Learning for Sentiment Analysis : A Survey](https://arxiv.org/abs/1801.07883)
 * [Introduction to Visual Question Answering: Datasets, Approaches and Evaluation](https://tryolabs.com/blog/2018/03/01/introduction-to-visual-question-answering/)
   * Visual QAのタスクについて、データセット、ベースライン、評価手法、将来の応用など研究を始めるのに必要なことが一通り書かれた記事(データセットについては問題点まで指摘されている)。
+* [Machine Learning on Source Code](https://ml4code.github.io/)
+  * 機械学習をシステム開発に役立てる研究のサーベイ。List of Papersには2007年のからの研究がずらりと並ぶ。コードの補完や訂正に関するものが多いが、コミットメッセージやコメントの生成、画面からのコード生成といった珍しいものもある。
 
 ## Dialog
 
